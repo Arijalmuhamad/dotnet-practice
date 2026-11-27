@@ -14,9 +14,11 @@ class Program
 		//NullablePractice.Run();
 
 		//PatternPractice.Run();
-		PatternDailyTask.Run();
+		// PatternDailyTask.Run();
 
 		// LinqPractice.Run();
+		LinqDailyTask.Run();
+
 
 		// await AsyncPractice.RunAsync();
 	}
